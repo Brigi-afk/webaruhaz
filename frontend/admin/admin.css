@@ -1,0 +1,26 @@
+body {
+  background-color: rgba(0, 87, 173);
+  /*background-image: url(forras/background_2.jpg);*/
+}
+.navbar {
+  background-color: rgba(0, 0, 0, 0.75); 
+    position: fixed !important;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+     display: flex;
+}
+article {
+  margin-top: 112px;
+}
+
+.navbar img {
+    width: 70%;
+}
+.navbar p {
+  color: white;
+}
+
+.container {
+    background-color: rgba(255, 255, 0, 0.823);
+}
